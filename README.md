@@ -1,16 +1,41 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Joseph Eze</h1>
+<h3 align="center">🚀 Building AI-powered apps, web tools & automation systems</h3>
 
-<!--
-**josepheze-dev/josepheze-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🧠 About Me
+- 💻 Aspiring Full-Stack Developer  
+- 🤖 Interested in AI, automation & tech  
+- 🌍 Based in Lagos, Nigeria  
+- 🚀 Currently learning and building projects  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⚒️ Tech Stack
+- Java  
+- Python  
+- JavaScript (learning)  
+- HTML & CSS  
+- Git & GitHub  
+
+---
+
+## 🚀 Current Focus
+- Building real-world projects  
+- Improving coding skills daily  
+- Learning full-stack development  
+
+---
+
+## 📌 Projects Coming Soon
+- AI Study App  
+- Transcription Tools  
+- Portfolio Website
+- Smart Expense Tracker 
+
+---
+
+
+---
+
+⭐ *Consistency beats talent. I'm building every day.*
